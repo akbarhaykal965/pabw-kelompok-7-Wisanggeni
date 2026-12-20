@@ -217,9 +217,20 @@
     });
 
     document.getElementById('openSidebarBtn').addEventListener('click', () => {
-      document.getElementById('sidebar').classList.add('open');
+      const sidebar = document.getElementById('sidebar');
+      if (window.innerWidth <= 860) {
+        sidebar.classList.toggle('open');
+      } else {
+        sidebar.classList.toggle('collapsed');
+      }
     });
-    document.getElementById('closeSidebarBtn').addEventListener('click', closeMobileSidebar);
+    document.getElementById('closeSidebarBtn').addEventListener('click', () => {
+      const sidebar = document.getElementById('sidebar');
+      sidebar.classList.remove('open');
+      if (window.innerWidth > 860) {
+        sidebar.classList.add('collapsed');
+      }
+    });
 
     window.addEventListener('hashchange', () => {
       const m = window.location.hash.match(/qr=([^&]+)/i);

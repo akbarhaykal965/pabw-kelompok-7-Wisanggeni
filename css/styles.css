@@ -97,6 +97,11 @@ code {
   height: 100vh;
   overflow-y: auto;
   z-index: 30;
+  transition: margin-left 0.2s ease, transform 0.2s ease;
+}
+
+.sidebar.collapsed {
+  margin-left: -272px;
 }
 
 .brand {
@@ -1204,10 +1209,12 @@ tbody tr:last-child td {
 }
 
 @media (max-width: 860px) {
-  .sidebar {
+  .sidebar,
+  .sidebar.collapsed {
     position: fixed;
     left: 0;
     top: 0;
+    margin-left: 0;
     transform: translateX(-100%);
     transition: transform 0.2s ease;
   }

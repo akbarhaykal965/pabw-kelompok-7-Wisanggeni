@@ -94,7 +94,9 @@
   }
 
   function closeMobileSidebar() {
-    document.getElementById('sidebar').classList.remove('open');
+    const sidebar = document.getElementById('sidebar');
+    if (!sidebar) return;
+    sidebar.classList.remove('open');
   }
 
   const features = {};
