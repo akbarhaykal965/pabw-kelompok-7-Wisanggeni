@@ -15,9 +15,9 @@ Aplikasi web omnichannel untuk toko thrift dan konsinyasi barang titipan (POS to
 
 ## Cara Menjalankan Aplikasi (Docker + MariaDB)
 
-Aplikasi ini terhubung ke container database `dbserver` pada jaringan Docker `wisanggeni` (dari repositori `projectsjk-Wisanggeni`).
+Aplikasi ini menggunakan PHP 8.3 native dengan ekstensi PDO MySQL/MariaDB dan dapat dijalankan melalui Docker maupun web server lokal (XAMPP/Laragon).
 
-1. **Pastikan jaringan dan database container berjalan** (`wisanggeni` & `dbserver`).
+1. **Pastikan jaringan Docker `wisanggeni` dan service database `dbserver` aktif** (atau sesuaikan `DB_HOST` ke `127.0.0.1` bila memakai MySQL lokal).
 2. **Salin konfigurasi environment** (`.env` tidak dimasukkan ke repository):
    ```bash
    cp .env.example .env
