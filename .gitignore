@@ -1,0 +1,13 @@
+# Environment variables (jangan pernah commit .env ke repository)
+.env
+.env.local
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dependencies / Logs
+vendor/
+*.log

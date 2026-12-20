@@ -1,0 +1,17 @@
+services:
+  thrifthub-web:
+    build: .
+    container_name: thrifthub_web
+    restart: unless-stopped
+    ports:
+      - "8081:80"
+    volumes:
+      - ./:/var/www/html
+    env_file:
+      - .env
+    networks:
+      - wisanggeni
+
+networks:
+  wisanggeni:
+    external: true
